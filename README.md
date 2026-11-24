@@ -25,28 +25,16 @@ environments for the two workflows.
 NEAT/
 ├── README.md
 ├── LICENSE
-├── manuscript/
+├── manuscript/                          # Documents scripts and data to reproduce analysis
 │   ├── README.md
 │   ├── requirements.txt
-│   ├── manuscript_final_model/          # Final bundle and best parameters
-│   ├── manuscript_interim_model/        # Historical forest, imputer, and encoders
+│   ├── manuscript_final_model/          # The final model trained on all samples in the development set
+│   ├── manuscript_interim_model/        # The interim model 
 │   ├── data/
-│   │   ├── interim_model_training_testing_data/
-│   │   ├── missing_data_handeling/      # Strategy 1 and Strategy 2 datasets
-│   │   ├── prospective_cohort/          # Ready comparison CSV and provenance
-│   │   ├── review_time_analysis_data/
-│   │   ├── predict_new_case_data/       # Demo pVACseq TSVs
-│   │   └── manuscript_prediction_results/
-│   ├── scripts/
-│   │   ├── model_development_100iter/
-│   │   ├── prospective_cohort_analysis/
-│   │   ├── ml_randomforest_interim_model.py
-│   │   ├── predict_final_model.py
-│   │   └── review_time_analysis.py
-│   └── results/                        # Generated analysis outputs
-└── model_development/
+│   └── scripts/
+└── model_development/                  # Used for future model development
     ├── requirements.txt
-    ├── data/                           # Pre-encoding and encoded tables
+    ├── data/                           # Pre-encoding and encoded tables for future training
     ├── scripts/
     │   ├── README.md
     │   ├── encode_missing.py
@@ -54,19 +42,9 @@ NEAT/
     │   └── predict.py                  # 7.2 model with missingness encoding
     └── model/
         ├── pvactools7.2_model/          # Revised model and saved evaluations
-        │   ├── random_forest_ds_pvactools7.2.joblib
-        │   ├── label_encoders_numpy126.pkl
-        │   ├── cv_results.csv
-        │   ├── oob_performance.csv
-        │   ├── prospective_performance.csv
-        │   └── prospective_predictions.csv
         └── pvactools7.0_model/          # Legacy model, imputer, and encoders
-            ├── README.md
-            ├── rf_downsample_model_numpy126.pkl
-            ├── trained_imputer_numpy126.joblib
-            ├── label_encoders_numpy126.pkl
-            └── archived/               # Previous training/imputation scripts and data
 ```
+
 
 ## Manuscript analyses
 
