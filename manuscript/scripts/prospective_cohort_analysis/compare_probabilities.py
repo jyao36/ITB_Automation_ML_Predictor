@@ -82,7 +82,7 @@ def main():
     joined = load_data(args.input)
     x = joined.interim_accept_probability.to_numpy(dtype=float)
     y = joined.final_accept_probability.to_numpy(dtype=float)
-    colors = {"Accept": "green", "Review": "orange", "Reject": "red"}
+    colors = {"Accept": "#3EA8B6", "Review": "#EBCE78", "Reject": "#E66060"}
     if joined.Evaluation.isna().any() or not set(joined.Evaluation).issubset(colors):
         raise ValueError("Unexpected manuscript Evaluation labels")
     if np.ptp(x) == 0 or np.ptp(y) == 0:
