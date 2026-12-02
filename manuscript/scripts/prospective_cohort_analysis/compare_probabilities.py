@@ -94,7 +94,7 @@ def main():
     for label, color in colors.items():
         selected = joined.Evaluation.eq(label)
         ax.scatter(x[selected], y[selected], c=color, label=f"{label} (n={selected.sum()})",
-                   s=22, alpha=0.65, edgecolors="none")
+                   s=22, alpha=0.90, edgecolors="none")
     ax.plot([0, 1], [0, 1], color="gray", linestyle="--", linewidth=1)
     for threshold, label in [(0.3, "Reject threshold"), (0.55, "Accept threshold")]:
         ax.axvline(threshold, color="black", linestyle=":", linewidth=1, alpha=0.7)
